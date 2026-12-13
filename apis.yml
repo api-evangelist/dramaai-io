@@ -1,0 +1,30 @@
+aid: dramaai-io
+name: dramaai.io
+description: 'dramaai.io is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/dramaai-io/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-13'
+modified: '2026-12-13'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://dramaai.io
+- type: Documentation
+  url: https://dramaai.io/llms.txt
+x-submission-notes: 'AI-generation web tool with MCP server (credits); one operator, outreach@ batch;
+  Kin 12-12: list. AI Drama Maker: Make an AI Short Drama Series. Make an AI short drama: write a premise,
+  get a series bible, a fictional cast and episode scripts, then render vertical episodes with spoken
+  dialogue. Th'
+x-submission-probe: root 200, invented path 404, llms.txt 200 naming MCP server
